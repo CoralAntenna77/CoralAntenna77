@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good evening, I'm CoralAntenna77
 
-<!--
-**CoralAntenna77/CoralAntenna77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · Prototyping little ideas
 
-Here are some ideas to get you started:
+I'm a mobile developer. Ctrl+C, Ctrl+V enthusiast. Writing from Warsaw Poland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 📍 Around Warsaw Poland
+- 🧪 Exploring Linux
+
+## When I'm not coding
+
+- Never far from surfing
+- Happiest with a coffee and a blank page
+
+## Quick intro
+
+- 🔭 Currently building my dotfiles
+- 🌱 Learning Dutch and Ukrainian
+- 📍 Based in Warsaw Poland
+- 🗣️ Conversational Malay
